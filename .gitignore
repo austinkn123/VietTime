@@ -8,3 +8,7 @@ spike/recordings/
 
 # Server history and reply audio stay on the PC
 server/data/
+
+# Node packages and the retired Expo app's leftovers on the PC
+node_modules/
+.expo/

@@ -2,6 +2,7 @@
 fastapi>=0.115
 uvicorn>=0.30
 python-multipart>=0.0.9
+cryptography>=42  # makes the https certificate the iPhone needs
 requests
 soundfile
 numpy
